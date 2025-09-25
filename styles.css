@@ -1,0 +1,45 @@
+css,
+    /* Style the ID selectors */
+#page-header {
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+#recipe-title {
+    color: #333;
+    text-align: center;
+}
+
+#page-footer {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    border-top: 5px solid #555;
+}
+
+/* Style the class selectors */
+.essential {
+    font-weight: bold;
+    color: #006400; /* Dark Green */
+}
+
+.important {
+    background-color: #fffacd; /* Lemon Chiffon */
+    padding: 5px;
+}
+
+.note {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 20px;
+}
+
+.warning {
+    color: red;
+    font-weight: bold;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 0.8em;
+}
